@@ -1,0 +1,1 @@
+{"id":"462aa6a764","ts":"2026-12-10T00:24:11.738Z","from":"web:Cheng-Ning_Huang","text":"1) initial rice mass for demo or experience is not recorded (I think). if it was above 180g, the model should use extrapolation\n2) the stopping tolerance is min(5g, 5%) I think, needs double check\n3) he/him for all members\n4) I think upright is more intuitive"}
